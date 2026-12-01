@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-page text-ink font-sans antialiased}
+.dark body{@apply bg-d-bg text-d-text}
+:focus-visible{outline:2px solid #FF9900;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
