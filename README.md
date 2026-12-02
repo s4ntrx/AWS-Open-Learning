@@ -23,3 +23,6 @@ No server, database or other hosting is needed. `npm run build` outputs static f
 2. In Vercel choose Add New > Project, import the repository and keep the detected Vite settings (`vercel.json` sets them).
 3. Click Deploy. Every push to `main` redeploys. No environment variables are needed.
 The app uses HashRouter and relative asset paths, so it works on Vercel, GitHub Pages or any static host.
+
+## Branding files
+Copy the original icons from the Cybersecurity app into `public/` with these exact names: `favicon.ico`, `icon.svg`, `apple-icon.png`. The header and `index.html` already reference them.

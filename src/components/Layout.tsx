@@ -8,9 +8,10 @@ export default function Layout({ children }: { children: ReactNode }) {
   const cats = [...new Set(lessons.map(l => l.category))]
   return (
     <div className="min-h-screen">
+      <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
       <header className="sticky top-0 z-20 flex items-center gap-3 bg-navy px-4 py-3 text-white">
         <button className="md:hidden" aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen(!open)}>☰</button>
-        <Link to="/" className="font-bold">AWS Open Learning <span className="text-aws">Academy</span></Link>
+        <Link to="/" className="flex items-center gap-2 font-bold"><img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" className="h-7 w-7" onError={e => { e.currentTarget.style.display = 'none' }} /><span>AWS OPEN LEARNING <span className="text-aws">ACADEMY</span></span></Link>
         <select aria-label="Theme" value={theme} onChange={e => setTheme(e.target.value as Theme)} className="ml-auto rounded bg-white/10 px-2 py-1 text-sm">
           <option className="text-black" value="system">System</option><option className="text-black" value="light">Light</option><option className="text-black" value="dark">Dark</option>
         </select>
@@ -30,8 +31,13 @@ export default function Layout({ children }: { children: ReactNode }) {
             </div>
           ))}
         </nav>
-        <main className="min-w-0 flex-1 p-4 md:p-8">{children}</main>
+        <main id="main" className="min-w-0 flex-1 p-4 md:p-8">{children}</main>
       </div>
+      <footer className="mx-auto max-w-6xl border-t border-slate-200 p-6 text-sm text-muted dark:border-slate-700">
+        <p className="font-semibold">AWS Open Learning Academy · By S4NTRX.sec</p>
+        <p>Educational material. Check details against the official AWS documentation. Lab commands are simulated; try real changes only in accounts you own.</p>
+        <p className="mt-2">{cats.map(c => <Link key={c} className="mr-3 underline" to={`/c/${c.toLowerCase()}`}>{c}</Link>)}</p>
+      </footer>
     </div>
   )
 }
