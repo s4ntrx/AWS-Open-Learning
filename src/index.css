@@ -3,3 +3,7 @@ body{@apply bg-page text-ink font-sans antialiased}
 .dark body{@apply bg-d-bg text-d-text}
 :focus-visible{outline:2px solid #FF9900;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+pre,code{@apply font-mono}
+h1,h2,h3{letter-spacing:-0.01em}
+html{scroll-behavior:smooth}
+body{line-height:1.65;transition:background-color .2s,color .2s}

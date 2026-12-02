@@ -6,6 +6,7 @@ export const catInfo: Record<string, string> = {
   Security: 'Identity, permissions and protecting your account.',
   Serverless: 'Event-driven code and queues with no servers to manage.',
   Management: 'Monitoring, logging and operating what you run.',
+  Architecture: 'Design principles for reliable, secure, efficient systems.',
   DevOps: 'Infrastructure as code and repeatable deployments.',
 }
 export const paths: { title: string; blurb: string; ids: string[] }[] = [

@@ -6,11 +6,11 @@ const phases: { name: string; weeks: string; goal: string; items: Item[]; out: s
 { name: 'Phase 1: Foundations', weeks: 'Weeks 1–3', goal: 'Understand how AWS is organised and how access is controlled.',
   items: [{ t: 'Identity and access', lesson: 'iam' }, { t: 'Regions, Availability Zones, pricing basics (see the Glossary)' }], out: 'A one-page glossary in your own words.' },
 { name: 'Phase 2: Core services', weeks: 'Weeks 4–10', goal: 'Learn compute, storage, networking and databases.',
-  items: [{ t: 'Virtual servers', lesson: 'ec2' }, { t: 'Object storage', lesson: 's3' }, { t: 'Private networks', lesson: 'vpc' }, { t: 'Relational databases', lesson: 'rds' }, { t: 'NoSQL', lesson: 'dynamodb' }, { t: 'Route 53 and CloudFront' }], out: 'A three-tier design with reasons for each choice.' },
+  items: [{ t: 'Virtual servers', lesson: 'ec2' }, { t: 'Object storage', lesson: 's3' }, { t: 'Private networks', lesson: 'vpc' }, { t: 'Relational databases', lesson: 'rds' }, { t: 'NoSQL', lesson: 'dynamodb' }, { t: 'DNS', lesson: 'route53' }, { t: 'Content delivery', lesson: 'cloudfront' }], out: 'A three-tier design with reasons for each choice.' },
 { name: 'Phase 3: Modern architecture', weeks: 'Weeks 11–16', goal: 'Build with serverless, queues, monitoring and infrastructure as code.',
   items: [{ t: 'Functions', lesson: 'lambda' }, { t: 'Queues', lesson: 'sqs' }, { t: 'Monitoring', lesson: 'cloudwatch' }, { t: 'Infrastructure as code', lesson: 'cloudformation' }, { t: 'Containers (ECS/EKS), Terraform, CI/CD' }], out: 'A serverless API design with validated templates.' },
 { name: 'Phase 4: Architect-level thinking', weeks: 'Weeks 17–22', goal: 'Design for security, cost and failure.',
-  items: [{ t: 'Well-Architected Framework' }, { t: 'Security services' }, { t: 'Cost optimization' }, { t: 'Backup and disaster recovery' }], out: 'Three or four documented architectures. Compare them with the diagrams page.' },
+  items: [{ t: 'Well-Architected Framework', lesson: 'wellarch' }, { t: 'Security services' }, { t: 'Cost optimization' }, { t: 'Backup and disaster recovery' }], out: 'Three or four documented architectures. Compare them with the diagrams page.' },
 ]
 export default function Roadmap({ kind, pr }: { kind: 'start' | 'roadmap'; pr: ProgressApi }) {
   const box = 'mt-4 rounded-lg border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-d-surf'

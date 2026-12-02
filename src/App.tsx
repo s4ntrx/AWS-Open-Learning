@@ -8,10 +8,11 @@ import Practice from './pages/Practice'
 import Roadmap from './pages/Roadmap'
 import Diagrams from './pages/Diagrams'
 import Category from './pages/Category'
+import Exam from './pages/Exam'
 export default function App() {
   const pr = useProgress()
   return (
-    <Layout>
+    <Layout pr={pr}>
       <Routes>
         <Route path="/" element={<Home pr={pr} />} />
         <Route path="/lesson/:id" element={<LessonPage pr={pr} />} />
@@ -24,6 +25,7 @@ export default function App() {
         <Route path="/roadmap" element={<Roadmap kind="roadmap" pr={pr} />} />
         <Route path="/diagrams" element={<Diagrams />} />
         <Route path="/c/:cat" element={<Category pr={pr} />} />
+        <Route path="/exam" element={<Exam />} />
         <Route path="*" element={<Home pr={pr} />} />
       </Routes>
     </Layout>

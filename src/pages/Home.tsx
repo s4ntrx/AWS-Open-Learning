@@ -9,7 +9,7 @@ export default function Home({ pr }: { pr: ProgressApi }) {
   const [q, setQ] = useState('')
   const hits = lessons.filter(l => (l.title + l.category + l.what).toLowerCase().includes(q.toLowerCase()))
   const next = lessons.find(l => !pr.p.done.includes(l.id))
-  const card = 'rounded-lg border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-d-surf'
+  const card = 'rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:shadow-md dark:border-slate-700 dark:bg-d-surf'
   return (
     <div className="max-w-3xl">
       <h1 className="text-3xl font-bold text-navy dark:text-d-text">Learn AWS. Understand the Cloud. Build Your Future.</h1>
